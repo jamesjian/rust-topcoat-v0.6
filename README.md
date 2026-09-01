@@ -2,18 +2,14 @@ This repository is all about Rust crate TopCoat v0.50 to create web applications
 
 Branches in this repository:
 
-[main](https://github.com/jamesjian/rust-topcoat-v0.5/tree/main): a basic web application displaying a static page
-
-[mysql_mariadb_database](https://github.com/jamesjian/rust-topcoat-v0.5/tree/mysql_mariadb_database): a simple web application using crate sqlx to access MySql/Mariadb
-
-[database_global_test_path_parameter](https://github.com/jamesjian/rust-topcoat-v0.5/tree/database_global_test_path_parameter): global database connection, unit test, and path parameter
+[main](https://github.com/jamesjian/rust-topcoat-v0.5/tree/main): a simple topcoat web application including global database connection, unit test, and path parameter
 
 
-# Topcoat v0.5.0 — Simple Web Application using global database connection and path parameter. 
+# Topcoat v0.6.2 — Simple Web Application using global database connection and path parameter. 
 
-A minimal web application built with **Topcoat v0.5.0** that connects to a MySQL/MariaDB database and get a product record from a table.
+A minimal web application built with **Topcoat v0.6.2** that connects to a MySQL/MariaDB database and get a product record from a table.
 
-> **Note:** Topcoat v0.5.0 introduces breaking changes and is **not** backward compatible with earlier versions.
+> **Note:** Topcoat v0.6.2 introduces breaking changes and is **not** backward compatible with earlier versions.
 
 ## Overview
 
