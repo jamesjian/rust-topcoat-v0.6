@@ -1,11 +1,13 @@
-mod app;
+
 mod handlers;
 mod models;
 mod templates;
 use sqlx::mysql::{MySqlPoolOptions, MySqlPool};
 use std::sync::OnceLock;
+use topcoat::router::{Router, RouterBuilderDiscoverExt};
 
 pub static DB_POOL: OnceLock<MySqlPool> = OnceLock::new();
+
 
 #[tokio::main]
 async fn main()->Result<(),sqlx::Error>{	
@@ -19,7 +21,7 @@ async fn main()->Result<(),sqlx::Error>{
 	DB_POOL.set(pool).expect("Failed to initialized globle DB pool");
 
 	
-	let router = app::router();
+	let router = Router::builder().discover().build();
 	topcoat::start(router).await.unwrap();
 	
 	Ok(())
